@@ -6,12 +6,15 @@ Welcome to the GeoSparkSim wiki!
 It is mainly developed by the contributors from [Data Systems Lab](https://www.datasyslab.net/)
 
 ### Installation
-* Download GeoSparkSim repository or `git clone https://github.com/zishanfu/GeoSparkSim.git`
+* Download GeoSparkSim repository or run command
+
+    `git clone https://github.com/zishanfu/GeoSparkSim.git`
 * Run `cd GeoSparkSim`
 * Run `mvn clean install` under GeoSparkSim folder
 
 ### Get Start
-* Run command `java -cp target/GeoSparkSim-1.0-SNAPSHOT-jar-with-dependencies.jar com.zishanfu.geosparksim.GeoSparkSim -h`
+* Run command
+`java -cp target/GeoSparkSim-1.0-SNAPSHOT-jar-with-dependencies.jar com.zishanfu.geosparksim.GeoSparkSim -h`
 <p align="center"><img src="https://github.com/zishanfu/GeoSparkSim/blob/dev/docs/images/helper.png" width="500"></p>
 
 * Run GeoSparkSim with `-o` to show the user interface
