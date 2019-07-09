@@ -6,11 +6,11 @@ Welcome to the GeoSparkSim wiki!
 It is mainly developed by the contributors from [Data Systems Lab](https://www.datasyslab.net/)
 
 ### Resources
-* Commands
-* Tutorials
-* API Reference
-* Output
-* Gallery
+* [API Reference](https://github.com/zishanfu/GeoSparkSim/wiki/API-Reference)
+* [Commands](https://github.com/zishanfu/GeoSparkSim/wiki/Commands)
+* [Gallery](https://github.com/zishanfu/GeoSparkSim/wiki/Gallery)
+* [Output](https://github.com/zishanfu/GeoSparkSim/wiki/Output)
+* [Tutorials](https://github.com/zishanfu/GeoSparkSim/wiki/Tutorials)
 
 ### Installation
 * Download GeoSparkSim repository or run command
