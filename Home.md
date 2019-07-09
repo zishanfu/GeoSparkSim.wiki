@@ -5,14 +5,32 @@ Welcome to the GeoSparkSim wiki!
 
 It is mainly developed by the contributors from [Data Systems Lab](https://www.datasyslab.net/)
 
-### Installation and Get Start
+### Installation
 * Download GeoSparkSim repository or `git clone https://github.com/zishanfu/GeoSparkSim.git`
 * Run `cd GeoSparkSim`
 * Run `mvn clean install` under GeoSparkSim folder
 
 ### Get Start
-* Run command line `java -cp target/GeoSparkSim-1.0-SNAPSHOT-jar-with-dependencies.jar com.zishanfu.geosparksim.GeoSparkSim -h`
-![helper](https://github.com/zishanfu/GeoSparkSim/blob/dev/docs/images/helper.png)
+* Run command `java -cp target/GeoSparkSim-1.0-SNAPSHOT-jar-with-dependencies.jar com.zishanfu.geosparksim.GeoSparkSim -h`
+<p align="center"><img src="https://github.com/zishanfu/GeoSparkSim/blob/dev/docs/images/helper.png" width="500"></p>
+
+* Run GeoSparkSim with `-o` to show the user interface
+<p align="center"><img src="https://github.com/zishanfu/GeoSparkSim/blob/dev/docs/images/ui.png" width="500"></p>
+
+* Run GeoSparkSim in standalone mode
+```
+  ./spark-folder/bin/spark-submit
+  --class com.zishanfu.geosparksim.GeoSparkSim
+  target/GeoSparkSim-1.0-SNAPSHOT-jar-with-dependencies.jar
+```
+* Run GeoSparkSim in distributed mode
+```
+  ./spark-folder/bin/spark-submit
+  --master <master-url>
+  --class com.zishanfu.geosparksim.GeoSparkSim
+  target/GeoSparkSim-1.0-SNAPSHOT-jar-with-dependencies.jar
+```
+* More details from [GeoSparkSim Wiki](https://github.com/zishanfu/GeoSparkSim/wiki)
 
 ### References
 * [Building a Large-Scale Microscopic Road Network Traffic Simulator in Apache Spark]()
@@ -21,7 +39,6 @@ To appear in proceedings of the IEEE International Conference on Mobile Data Man
 * [GeoSpark: A Cluster Computing Framework for Processing Large-Scale Spatial Data](https://dl.acm.org/citation.cfm?id=2820860)[[Project Website](https://datasystemslab.github.io/GeoSpark/)]
 Jia Yu, Jinxuan Wu and Mohamed Sarwat.
 In proceedings of the ACM International Conference on Advances in Geographic Information Systems, Seattle, WA, USA
-
 
 ### Questions
 Please contact ZishanFu@asu.edu
