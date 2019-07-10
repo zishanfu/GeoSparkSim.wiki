@@ -43,7 +43,7 @@ GeoSparkSim provides option fields which user can interactively play with GeoSp
 
 
 ### Manuscript Example
-
+Create a file with name **geosparksim.config**
 ```
 app.name=GeoSparkSim
 geo1.lat=33.48998
