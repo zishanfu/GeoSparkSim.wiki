@@ -3,6 +3,7 @@ There are three ways to launch GeoSparkSim application, interface, commands, and
 ### Interface
 `java -cp target/GeoSparkSim-1.0-SNAPSHOT-jar-with-dependencies.jar com.zishanfu.geosparksim.GeoSparkSim -o`
 <p align="center"><img src="https://github.com/zishanfu/GeoSparkSim/blob/dev/docs/images/ui.png" width="700"></p>
+
 * Select an area 
   1. Drag the red box to locate an area.
   2. Use the mouse to zoom in/out.
@@ -15,7 +16,7 @@ There are three ways to launch GeoSparkSim application, interface, commands, and
 * Click run simulation to start.
 * The text area will keep track of the simulation process.
 * When the simulation finished, click on show visualization and it will open traffic visualization panel.
-<p align="center"><img src="https://github.com/zishanfu/GeoSparkSim/blob/dev/docs/images/ui.png" width="700"></p>
+<p align="center"><img src="https://github.com/zishanfu/GeoSparkSim/blob/dev/docs/images/traffic.png" width="700"></p>
 
 ### Commands
 
