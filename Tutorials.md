@@ -1,4 +1,4 @@
-# There are three ways to launch GeoSparkSim application, interface, commands, and manuscript.
+There are three ways to launch GeoSparkSim application, interface, commands, and manuscript.
 
 ### Interface
 `java -cp target/GeoSparkSim-1.0-SNAPSHOT-jar-with-dependencies.jar com.zishanfu.geosparksim.GeoSparkSim -o`
