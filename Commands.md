@@ -2,7 +2,6 @@ GeoSparkSim provides option fields which user can interactively play with GeoSp
 ```
   java -cp GeoSparkSim.jar com.zishanfu.geosparksim.GeoSparkSim \
   -c <command> \
-  -d <distributed mode> \
   -f <output path> \
   -h <help> \
   -ln1 <longitude 1> \
@@ -12,8 +11,6 @@ GeoSparkSim provides option fields which user can interactively play with GeoSp
   -m <manuscript path> \
   -n <number of vehicles> \
   -o <ui> \
-  -p <number of partitions> \
-  -r <repartition period> \
   -s <simulation steps> \
   -t <timestep> \
   -y <generation type> \
@@ -29,14 +26,11 @@ GeoSparkSim provides option fields which user can interactively play with GeoSp
 | -ln2       | double  | Longitude 2                                     | -111.79722    |
 | -n         | int     | The number of vehicles                          | 10000         |
 | -s         | int     | The simulation steps                            | 600           |
-| -r         | int     | The repartition steps                           | 120           |
 | -t         | double  | Time per step                                   | 1             |
 | -f         | string  | Output file path                                |               |
-| -p         | int     | The number of data partitions                   | 100           |
 | -y         | string  | Vehicle generation type. (DSO or NB)            | DSO           |
 | -o         | boolean | Only run the interactive interface              |               |
 | -c         | boolean | Run all parameters in command line (experiment) |               |
-| -d         | boolean | Run in distributed mode                         |               |
 | -m         | string  | Manuscript path                                 |               |
 | -h         | boolean | Print usage help and exit                       |               |
 | -v         | boolean | Print version information and exit              |               |
@@ -54,6 +48,5 @@ vehicle.type=DSO
 vehicle.num=4000
 simulation.timestep=1
 simulation.step=600
-simulation.repartition=120
 simulation.output=/home/zishanfu/Downloads/geosparksim
 ```
