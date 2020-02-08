@@ -1,3 +1,5 @@
+This tutorial works for Linux and macOS system. For Windows users, please refer to the additional instruction at the bottom.
+
 There are three ways to launch GeoSparkSim application, interface, commands, and manuscript.
 
 ### Interface
@@ -10,7 +12,7 @@ There are three ways to launch GeoSparkSim application, interface, commands, and
   3. Drag the top-left or bottom-right red square to change red box shape.
 * Enter the number of vehicles in simulation.
 * Enter the simulation steps.
-* Enter the time per steps(second). For example, 600 steps and 1 second per steps means 10 minutes simulation.
+* Enter the time per steps(second). For example, 600 steps and 1 second per step means 10 minutes simulation.
 * Select the vehicle generation method in the dropdown list, Data-space oriented approach(DSO) or Network-based approach(NB). Data generation Reference[link](https://link.springer.com/article/10.1023/A:1015231126594).
 * Enter the output path to save the results.
 * Click run simulation to start.
@@ -36,3 +38,16 @@ Click on run as Maven build. Enter clean install to build the application. Click
 
 ### IntelliJ
 Build the project and click on run configurations. Enter main class entry **com.zishanfu.geosparksim.GeoSparkSim** with `-o` argument to get start.
+
+### Windows 
+1. For Windows users, if you have issues to install GeoSparkSim, please use the Linux subsystem.
+* Run "PowerShell" as administrator.
+* Run the command `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux`.
+* Restart your computer.
+* Install Ubuntu 18.04 LTS from the Microsoft Store.
+* Launch Ubuntu system and wait for installation.
+* Create your UNIX username and password. This could be different from or the same as your current Windows username and password.
+2. Install [VcXsrv Server](https://sourceforge.net/projects/vcxsrv/) on your Windows System to launch the UI.
+3. In your Linux Subsystem add the following to .bashrc file found at ~/.bashrc
+* `export DISPLAY="localhost:0"`.
+* This will make it so that this command is automatically executed whenever the Linux Subsystem is started.
